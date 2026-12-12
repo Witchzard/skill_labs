@@ -1,0 +1,6 @@
+{
+  "name": "Incident Log Analyzer",
+  "description": "AI-powered SRE incident investigation platform with automated log preprocessing, pattern clustering, compression, Gemini root-cause analysis, and reproducible benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

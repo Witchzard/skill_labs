@@ -1,0 +1,54 @@
+:root {
+  /* Palette */
+  --color-ink: #000000;
+  --color-ink-secondary: #242424;
+  --color-ink-tertiary: #6B6B6B;
+  --color-canvas: #FFFFFF;
+  --color-surface-warm: #F7F4ED;
+  --color-surface-muted: #F2F2F2;
+  --color-surface-cool: #F9F9F9;
+  --color-action: #1A8917;
+  --color-action-hover: #191919;
+  --color-border: #242424;
+  --color-border-light: #F2F2F2;
+
+  /* Fonts */
+  --font-serif: "Source Serif 4", Georgia, Times, serif;
+  --font-sans: "Inter", -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", monospace;
+
+  /* Type Scale */
+  --text-hero-display: clamp(3.5rem, 8.33vw, 7.5rem);
+  --leading-hero-display: 1;
+  --tracking-hero-display: -0.055em;
+
+  --text-section-display: clamp(2.75rem, 5.9vw, 5.3125rem);
+  --leading-section-display: 1.035;
+  --tracking-section-display: -0.055em;
+
+  --text-card-headline: 2rem;
+  --leading-card-headline: 1.125;
+  --tracking-card-headline: -0.035em;
+
+  --text-body-large: 1.25rem;
+  --leading-body-large: 1.4;
+
+  --text-body: 1rem;
+  --leading-body: 1.5;
+
+  --text-body-small: 0.875rem;
+  --leading-body-small: 1.43;
+
+  --text-label: 0.875rem;
+  --leading-label: 1.43;
+
+  --text-mono: 0.8125rem;
+
+  /* Radii */
+  --radius-pill: 9999px;
+  --radius-card: 0.75rem;
+  --radius-none: 0px;
+
+  /* Motion */
+  --transition-fade: 150ms ease;
+}

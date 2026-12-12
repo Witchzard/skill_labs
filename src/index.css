@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@theme {
+  --color-ink: var(--color-ink);
+  --color-ink-secondary: var(--color-ink-secondary);
+  --color-ink-tertiary: var(--color-ink-tertiary);
+  --color-canvas: var(--color-canvas);
+  --color-surface-warm: var(--color-surface-warm);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface-cool: var(--color-surface-cool);
+  --color-action: var(--color-action);
+  --color-action-hover: var(--color-action-hover);
+  --color-border: var(--color-border);
+  --color-border-light: var(--color-border-light);
+
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    color-scheme: light;
+  }
+
+  .type-hero-display {
+    font-family: var(--font-serif);
+    font-size: var(--text-hero-display);
+    font-weight: 400;
+    line-height: var(--leading-hero-display);
+    letter-spacing: var(--tracking-hero-display);
+  }
+
+  .type-section-display {
+    font-family: var(--font-serif);
+    font-size: var(--text-section-display);
+    font-weight: 400;
+    line-height: var(--leading-section-display);
+    letter-spacing: var(--tracking-section-display);
+  }
+
+  .type-card-headline {
+    font-family: var(--font-serif);
+    font-size: var(--text-card-headline);
+    font-weight: 400;
+    line-height: var(--leading-card-headline);
+    letter-spacing: var(--tracking-card-headline);
+  }
+
+  .type-body-large {
+    font-family: var(--font-sans);
+    font-size: var(--text-body-large);
+    font-weight: 400;
+    line-height: var(--leading-body-large);
+  }
+
+  .type-body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    font-weight: 400;
+    line-height: var(--leading-body);
+  }
+
+  .type-body-small {
+    font-family: var(--font-sans);
+    font-size: var(--text-body-small);
+    font-weight: 400;
+    line-height: var(--leading-body-small);
+  }
+
+  .type-label {
+    font-family: var(--font-sans);
+    font-size: var(--text-label);
+    font-weight: 500;
+    line-height: var(--leading-label);
+  }
+
+  .type-mono {
+    font-family: var(--font-mono);
+    font-size: var(--text-mono);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
